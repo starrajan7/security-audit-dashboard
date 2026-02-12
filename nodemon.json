@@ -1,0 +1,21 @@
+{
+  "watch": [
+    "server.js",
+    ".env"
+  ],
+  "ext": "js,json,env",
+  "ignore": [
+    "node_modules",
+    "src",
+    "*.log",
+    "*.pid"
+  ],
+  "exec": "node server.js",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "verbose": true,
+  "stdout": true,
+  "colours": true
+}
+
